@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#lista li {
+    cursor: pointer;
+    list-style: none;
+}
+
+.completada {
+    text-decoration: line-through;
+    color: rgba(128, 128, 128,.5);
+}
